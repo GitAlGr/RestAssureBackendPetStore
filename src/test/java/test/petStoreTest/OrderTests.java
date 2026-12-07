@@ -17,7 +17,7 @@ public class OrderTests {
     public void setUp() {
         baseURI = "https://petstore.swagger.io/v2";
     }
-
+//сысы
     @Test
     @DisplayName("Инвентаризация магазина")
     public void returnPetInventory() {
